@@ -5,9 +5,9 @@ on a Mac or Windows desktop app or on an Android phone, and you control everythi
 dashboard. This repo is the public build log: what changed, why, and the interesting problems
 along the way. The source code is private.
 
-**Latest: 1.2.0**, a top-down map of each bot's surroundings, paths you draw for anti-AFK
-walking, and a spawner automation that collects items, sorts them into storage and sells
-the rest every hour. See [CHANGELOG.md](CHANGELOG.md).
+**Latest: 1.4.0**, no more server pullbacks while walking, a lag fix for long sessions, and
+answers to the server's AFK check. In testing: a bot that builds cactus farms layer by layer.
+See [CHANGELOG.md](CHANGELOG.md).
 
 ## What it does
 

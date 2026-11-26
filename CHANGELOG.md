@@ -2,6 +2,59 @@
 
 Newest first. Versions are the desktop and Android app.
 
+## 26 Nov 2026: cactus farm builder (admin, in testing)
+
+**A bot that builds cactus farms.** You give it three corners of the bottom layer and where the
+dirt, sand and cactus shulker boxes stand, and it builds the farm layer by layer:
+- Dirt in a snake across the rows, sand on every other block, then cactus on the sand. Each
+  phase can be switched on or off, so a half-built layer can be finished from where it stopped.
+- It walks the rows with small jumps, refills from the shulker boxes as it goes, and puts
+  leftovers back, except the cactus the next layer will need.
+- Quick cactus placements that the server silently drops are caught and redone the careful way,
+  so no spot is left empty.
+- Teleport the bot onto a higher layer and press Start: it works out which layer it's standing
+  on and carries on there. The farm's details are saved, so nothing has to be typed in again.
+- The Build tab has a sketch that shows which block or box each set of coordinates is for, and
+  a single Start button with a short checklist.
+
+## 25 Nov 2026
+
+- **Water that behaves like the game.** The physics library pushed a bot in shallow water at full
+  strength, the way the game worked before 1.13. At the thin end of a stream, next to a farm's
+  collection hoppers, the server corrected the bot every tick even while it stood still. The
+  current is now worked out the way the game does it.
+- **Anti-AFK can keep to the floor it stands on**, walking only on the connected blocks of the
+  same kind, so it never steps off a platform or into a hopper line.
+- **Auto right-click** on the Move screen: every 4 seconds where the bot is looking. Anti-AFK
+  waits while it's on.
+- Spawner job: when a shulker box is full, it waits a minute with the box open so a hopper can
+  drain it, then puts the rest in.
+
+## 24 Nov 2026: 1.4.0
+
+- **No more pullbacks on 1.21.11.** The server's anti-cheat kept snapping walking bots back. The
+  cause was a handful of small differences between the bot library and the real client: the head
+  turn and the key presses went out in the wrong order around the movement packet, a server
+  correction wrongly marked the bot as in the air, newer velocity packets were scaled wrongly,
+  and speed effects were ignored. All fixed.
+- **Answers the server's AFK check**: it reads the code from the check's menu, clicks it in,
+  and leaves the AFK area.
+- **Lag fix**: mobs and players that went out of view were never forgotten, so after hours the
+  app slowed down. They're now dropped after 10 seconds.
+- Fixed a duplicate connection when a bot was stopped and started again during a reconnect.
+
+## 17 to 21 Nov 2026
+
+- Spawner job: several items per spawner, each into its own shulker box, taken out in loads one
+  item at a time, and Sell All only once every listed item is out.
+- Android: an adaptive launcher icon, so the art fills the icon shape.
+- The update bar is one compact row on phones.
+
+## 16 Nov 2026: 1.3.0
+
+- The map and movement are available to everyone, with a simpler Move screen: a walk joystick
+  and a look joystick.
+
 ## 16 Nov 2026: 1.2.0 (in testing)
 
 **Spawner automation.** Some servers have "virtual" spawners that keep their drops in a
