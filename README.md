@@ -5,8 +5,8 @@ on a Mac or Windows desktop app or on an Android phone, and you control everythi
 dashboard. This repo is the public build log: what changed, why, and the interesting problems
 along the way. The source code is private.
 
-**Latest: 1.4.0**, no more server pullbacks while walking, a lag fix for long sessions, and
-answers to the server's AFK check. In testing: a bot that builds cactus farms layer by layer.
+**Latest: 1.5.0**, the Windows window always opens again, and walking bots carry on by
+themselves a few minutes after a reconnect. Admins also get a bot that builds cactus farms.
 See [CHANGELOG.md](CHANGELOG.md).
 
 ## What it does
