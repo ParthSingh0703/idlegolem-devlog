@@ -2,6 +2,36 @@
 
 Newest first. Versions are the desktop and Android app.
 
+## 27 Nov 2026: 1.6.0
+
+### Getting out of the AFK area
+
+**The problem.** Some servers move a player who seems idle into a closed AFK area. They can do
+it every couple of minutes, and they don't care whether the bot is moving. Small steps, a
+crouched shuffle, stepping off and back, and switching hotbar slots were all tried live. None of
+them stopped it. A bot that got moved stayed in the box until someone noticed.
+
+**The fix.** The bot gets itself back out. When it's moved, it tries the server's own return
+commands first, then its home, and as a last resort walks out of the box. Once it's back on its
+spot it carries on with whatever it was doing. This works the same with movement off or on.
+
+### Jobs that pick up where they stopped
+
+- **Spawner jobs resume.** A job that gets moved partway through now waits until the bot is back
+  and continues from the same spawner and the same load. Before, a menu that the move closed was
+  read as an empty storage, so the job skipped ahead and left items in the bot's inventory.
+- **Walking to the spawner.** The bot now knows where each spawner and storage box is, so when
+  one is out of arm's reach it walks next to it first, instead of failing at the edge of its range.
+- **Movement off now means standing still.** With movement off, the bot stays on its block and
+  only looks around now and then. Small shuffles didn't fool the server anyway, and on a farm a
+  step to the side can walk a bot into a cactus.
+
+### For admins
+
+- Build alerts with sound when a farm build or area fill pauses, stops, or seems stuck.
+- The cactus farm form takes the far corner of the area, and the app works out where the rows end.
+- Building bots go and fetch potions when they run low, and a new job fills an area with stone.
+
 ## 26 Nov 2026: 1.5.0
 
 ### The Windows window that never opened

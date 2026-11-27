@@ -5,8 +5,8 @@ on a Mac or Windows desktop app or on an Android phone, and you control everythi
 dashboard. This repo is the public build log: what changed, why, and the interesting problems
 along the way. The source code is private.
 
-**Latest: 1.5.0**, the Windows window always opens again, and walking bots carry on by
-themselves a few minutes after a reconnect. Admins also get a bot that builds cactus farms.
+**Latest: 1.6.0**, a bot that the server moves into its AFK area now gets itself back out and
+carries on where it was, and spawner jobs resume instead of starting over.
 See [CHANGELOG.md](CHANGELOG.md).
 
 ## What it does
@@ -17,7 +17,8 @@ See [CHANGELOG.md](CHANGELOG.md).
   the server opens (clickable), stats, alerts to Discord, backup and restore.
 - **Anti-AFK movement** that the server's movement checks accept: small steps, wandering near
   home, or a path you draw on the map. If a bot is kicked while walking, it holds still after
-  rejoining until you turn movement back on.
+  rejoining until you turn movement back on. If the server moves it into an AFK area anyway,
+  it gets itself back out.
 - **Automation**: join, death and repeat steps, whisper auto-replies, a "player nearby" alert,
   and a spawner job that empties virtual spawners on a timer.
 - **Accounts and plans**: sign in with Discord, plan limits (bots, devices, bot-hours a day),
@@ -61,5 +62,7 @@ See [CHANGELOG.md](CHANGELOG.md).
 | 14 Nov 2026 | First bot manager, dashboard and in-game builder; desktop app |
 | 15 Nov 2026 | Android app; phone layout; Discord accounts and plans |
 | 16 Nov 2026 | Proxies, invite-only sign-in, update notices (1.1.0); movement, map, spawner job (1.2.0) |
+| 26 Nov 2026 | Windows window fix, walking bots resume after a reconnect (1.5.0) |
+| 27 Nov 2026 | Getting out of the AFK area, spawner jobs resume (1.6.0) |
 
 Full details in [CHANGELOG.md](CHANGELOG.md).
